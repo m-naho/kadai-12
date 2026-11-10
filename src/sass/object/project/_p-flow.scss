@@ -26,33 +26,30 @@
 }
 
 .c-flow__item {
-}
-
-.c-flow__icon {
   position: relative;
   &::after {
     content: "";
     width: rem(2);
-    height: rem(80);
+    top: rem(70);
+    bottom: rem(-50);
     background-color: #e6eef6;
     position: absolute;
-    top: 100%;
-    left: 50%;
+    z-index: -1;
+    left: rem(65);
     @include mq(md) {
       content: "";
       width: rem(100);
       height: rem(2);
       background-color: #e6eef6;
       position: absolute;
-      top: 50%;
-      left: 0;
+      top: 25%;
       left: 90%;
     }
   }
 }
 
 .c-flow__item:nth-child(5) {
-  .c-flow__icon::after {
+  &::after {
     display: none;
   }
 }

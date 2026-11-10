@@ -84,7 +84,7 @@
   }
 }
 
-.chart__center-text {
+.p-chart__center-text {
   color: $blue;
   font-size: rem(19);
   font-weight: 700;
@@ -94,7 +94,7 @@
   }
 }
 
-.chart__label-age {
+.p-chart__label--age {
   position: absolute;
   top: 50%;
   right: 0;
@@ -104,7 +104,7 @@
   }
 }
 
-.chart__label-30 {
+.p-chart__label--30 {
   font-size: rem(17);
   font-weight: 700;
   color: $white;
@@ -117,7 +117,7 @@
   }
 }
 
-.chart__label-bottom {
+.p-chart__label--bottom {
   font-size: rem(29);
   font-weight: 700;
   color: $white;
@@ -131,7 +131,7 @@
   }
 }
 
-.chart__label-age2 {
+.p-chart__label--age2 {
   position: absolute;
   top: 35%;
   left: -5%;
@@ -141,7 +141,7 @@
   }
 }
 
-.chart__label-40 {
+.p-chart__label--40 {
   font-size: rem(17);
   font-weight: 700;
   color: $white;
@@ -154,7 +154,7 @@
   }
 }
 
-.chart__label-bottom2 {
+.p-chart__label--bottom2 {
   font-size: rem(29);
   font-weight: 700;
   color: $white;
@@ -222,7 +222,7 @@
   }
 }
 
-.chart__center-text2 {
+.p-chart__center-text2 {
   color: $blue;
   font-size: rem(19);
   font-weight: 700;
@@ -232,7 +232,7 @@
   }
 }
 
-.chart__label-income {
+.p-chart__label--income {
   position: absolute;
   top: 70%;
   right: 20%;
@@ -242,25 +242,33 @@
   }
 }
 
-.chart__label-600 {
+.p-chart__label--600 {
   font-size: rem(17);
   font-weight: 700;
   color: $white;
-  -webkit-text-stroke: 5px $orange;
+  -webkit-text-stroke: 4px $orange;
   paint-order: stroke fill;
+
   @include mq(md) {
     font-size: rem(26);
-    -webkit-text-stroke: 8px $orange;
-    paint-order: stroke fill;
+    $shadow: ();
+  @for $i from 1 through 2 {
+    $shadow: append($shadow, #{$i}px #{$i}px 0 $orange, comma);
+    $shadow: append($shadow, #{-$i}px #{$i}px 0 $orange, comma);
+    $shadow: append($shadow, #{$i}px #{-$i}px 0 $orange, comma);
+    $shadow: append($shadow, #{-$i}px #{-$i}px 0 $orange, comma);
+  }
+  text-shadow: $shadow;
   }
 }
 
-.chart__label-bottom3 {
+.p-chart__label--bottom3 {
   font-size: rem(29);
   font-weight: 700;
   color: $white;
   -webkit-text-stroke: 5px $orange;
   paint-order: stroke fill;
+  stroke-linejoin: round;
   @include mq(md) {
     font-size: rem(40);
     -webkit-text-stroke: 8px $orange;
@@ -269,7 +277,7 @@
   }
 }
 
-.chart__label-income2 {
+.p-chart__label--income2 {
   position: absolute;
   top: 35%;
   left: -5%;
@@ -280,20 +288,26 @@
   }
 }
 
-.chart__label-800 {
+.p-chart__label--800 {
   font-size: rem(17);
   font-weight: 700;
   color: $white;
-  -webkit-text-stroke: 5px $blue;
+  -webkit-text-stroke: 4px $blue;
   paint-order: stroke fill;
   @include mq(md) {
     font-size: rem(26);
-    -webkit-text-stroke: 8px $blue;
-    paint-order: stroke fill;
+    $shadow: ();
+  @for $i from 1 through 2 {
+    $shadow: append($shadow, #{$i}px #{$i}px 0 $blue, comma);
+    $shadow: append($shadow, #{-$i}px #{$i}px 0 $blue, comma);
+    $shadow: append($shadow, #{$i}px #{-$i}px 0 $blue, comma);
+    $shadow: append($shadow, #{-$i}px #{-$i}px 0 $blue, comma);
+  }
+  text-shadow: $shadow;
   }
 }
 
-.chart__label-bottom4 {
+.p-chart__label--bottom4 {
   font-size: rem(29);
   font-weight: 700;
   color: $white;

@@ -28,8 +28,7 @@
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans+JP:wght@100..900&&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet" />
   <!-- css -->
@@ -75,7 +74,7 @@
               <a href="#" class="p-header__nav-link">アーカイブ動画</a>
             </li>
           </ul>
-          <button class="p-header__contact">
+          <div class="p-header__contact">
             <svg class="p-header__icon-mail" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 16" width="30" height="20">
               <g fill="none" stroke="white" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round">
                 <rect x="2" y="1" width="20" height="14" rx="1.5" />
@@ -83,16 +82,14 @@
               </g>
             </svg>
             <a href="#" class="p-header__contact-link">お問い合わせ</a>
-          </button>
+          </div>
         </nav>
       </div>
     </div>
   </header>
   <main>
     <!-- fv -->
-    <button class="p-fv__reserve-circle">
-      <a href="#" class="p-fv__circle-link">予約はこちら</a>
-    </button>
+    <a href="#" class="p-fv__circle-link p-fv__reserve-circle">予約はこちら</a>
     <div class="p-fv">
       <div class="p-fv__picture">
         <picture class="p-fv__image">
@@ -133,13 +130,12 @@
               </li>
             </ul>
           </div>
-          <button class="c-button__black p-fv__button-black">
-            <a href="#" class="c-button__black-link p-fv__black-link">無料セミナー日程を確認する</a>
-          </button>
-          <button class="p-fv__reserve-square">
-            <img src="./images/calendar-logo.png" alt="" class="p-fv__button-icon" />
-            <a href="#" class="p-fv__square-link">予約はこちら</a>
-          </button>
+          <a href="#" class=" p-fv__button-black
+              c-button__black">無料セミナー日程を確認する</a>
+          <a href="#" class="p-fv__reserve-square">
+            <img src="./images/calendar-logo.png" aria-hidden="true" class="p-fv__button-icon" />
+            <span class="p-fv__square-text">予約はこちら</span>
+          </a>
         </div>
       </div>
     </div>
@@ -151,10 +147,10 @@
         </h2>
       </div>
       <div class="p-learn__inner">
-        <ul class="c-learn__list">
+        <ul class="p-learn__list c-learn__list">
           <li class="c-learn__item">
             <div class="c-learn__img-wrapper">
-              <img src="./images/learn1.svg" alt="" class="c-learn__img" />
+              <img src="./images/learn1.svg" alt="不動産投資の仕組みアイコン画像" loading="lazy" width="100" height="80" class="c-learn__img" />
             </div>
             <h3 class="c-learn__text">
               初心者もよくわかる<br />「不動産投資の仕組み」
@@ -162,7 +158,7 @@
           </li>
           <li class="c-learn__item">
             <div class="c-learn__img-wrapper">
-              <img src="./images/learn2.svg" alt="" class="c-learn__img" />
+              <img src="./images/learn2.svg" loading="lazy" width="100" height="80" alt="不リスクヘッジのアイコン画像" class="c-learn__img" />
             </div>
             <h3 class="c-learn__text">
               不動産投資ならではの<br />「リスクヘッジ法」
@@ -170,7 +166,7 @@
           </li>
           <li class="c-learn__item">
             <div class="c-learn__img-wrapper">
-              <img src="./images/learn3.svg" alt="" class="c-learn__img" />
+              <img src="./images/learn3.svg" alt="物件タイプ比較のアイコン画像" loading="lazy" width="110" height="70" class="c-learn__img" />
             </div>
             <h3 class="c-learn__text">
               中古・新築の違いとは？<br />「物件タイプ比較」
@@ -178,7 +174,7 @@
           </li>
           <li class="c-learn__item">
             <div class="c-learn__img-wrapper">
-              <img src="./images/learn4.svg" alt="" class="c-learn__img" />
+              <img src="./images/learn4.svg" loading="lazy" width="100" height="100" alt="独自サービスのアイコン画像" class="c-learn__img" />
             </div>
             <h3 class="c-learn__text">
               プロパティエージェントの<br />「独自サービス」
@@ -212,9 +208,9 @@
             </p>
             <p class="p-learn__banner-yellow">無料プレゼント！</p>
           </div>
-          <button class="c-button__black p-learn__black">
-            <a href="#" class="c-button__black-link">無料セミナー日程を確認する</a>
-          </button>
+          <a href="#" class=" p-learn__black
+            p-fv__button-black
+            c-button__black">無料セミナー日程を確認する</a>
         </div>
       </div>
     </section>
@@ -227,79 +223,83 @@
         <div class="p-participant__chart-container">
           <div class="p-participant__pie-chart">
             <div class="p-participant__center">
-              <span class="chart__center-text">
+              <span class="p-chart__center-text">
                 年齢
               </span>
             </div>
-            <div class="chart__label-age">
-              <p class="chart__label-30">30代</p>
-              <p class="chart__label-bottom">54%</p>
+            <div class="p-chart__label--age">
+              <p class="p-chart__label--30">30代</p>
+              <p class="p-chart__label--bottom">54%</p>
             </div>
-            <div class="chart__label-age2">
-              <p class="chart__label-40">40代</p>
-              <p class="chart__label-bottom2">30%</p>
+            <div class="p-chart__label--age2">
+              <p class="p-chart__label--40">40代</p>
+              <p class="p-chart__label--bottom2">30%</p>
             </div>
           </div>
-          <p class="p-participant__text">30〜40代で</br>
+          <p class="p-participant__text">30〜40代で<br>
             80%以上！</p>
         </div>
         <div class="p-participant__chart-container2">
           <div class="p-participant__pie-chart2">
             <div class="p-participant__center2">
-              <span class="chart__center-text2">
+              <span class="p-chart__center-text2">
                 年収
               </span>
             </div>
-            <div class="chart__label-income">
-              <p class="chart__label-600">600〜799万</p>
-              <p class="chart__label-bottom3">33%</p>
+            <div class="p-chart__label--income">
+              <p class="p-chart__label--600">600〜799万</p>
+              <p class="p-chart__label--bottom3">33%</p>
             </div>
-            <div class="chart__label-income2">
-              <p class="chart__label-800">800〜999万
+            <div class="p-chart__label--income2">
+              <p class="p-chart__label--800">800〜999万
               </p>
-              <p class="chart__label-bottom4">19%</p>
+              <p class="p-chart__label--bottom4">19%</p>
             </div>
           </div>
-          <p class="p-participant__text2">年収600〜799万層が</br>
+          <p class="p-participant__text2">年収600〜799万層が<br>
             最も多いです！</p>
         </div>
       </div>
     </section>
     <section class="p-voice">
       <h2 class="c-title p-voice__title js-fade__item">
-        <span class="c-title__en" aria-hidden="true">Voice</span>
-        <span class="c-title__ja">お客さまの声</span>
+        <span class="p-voice__title-en c-title__en" aria-hidden="true">Voice</span>
+        <span class="p-voice__title-ja c-title__ja">お客さまの声</span>
       </h2>
       <div class="p-voice__swiper js-swiper swiper">
         <ul class="p-voice__swiper-wrapper swiper-wrapper">
           <li class="p-voice__swiper-slide swiper-slide">
-            <div class="c-voice__card">
-              <div class="c-voice__img">
-                <img src="./images/voice1.jpg" alt="" />
-                <p class="c-voice__id">#01</p>
+            <a href="#" class="p-voice__item-link">
+              <div class="c-voice__card">
+                <div class="c-voice__img">
+                  <img src="./images/voice1.jpg" alt="" />
+                  <p class="c-voice__id">#01</p>
+                </div>
+                <div class="c-voice__content">
+                  <h3 class="c-voice__job">20代男性 会社員</h3>
+                  <p class="c-voice__text">
+                    ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
+                  </p>
+                </div>
               </div>
-              <div class="c-voice__content">
-                <p class="c-voice__job">20代男性 会社員</p>
-                <p class="c-voice__text">
-                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
-                </p>
-              </div>
-            </div>
+            </a>
           </li>
 
           <li class="p-voice__swiper-slide swiper-slide">
-            <div class="c-voice__card">
-              <div class="c-voice__img">
-                <img src="./images/voice2.jpg" alt="" />
-                <p class="c-voice__id">#02</p>
+            <a href="#" class="p-voice__item-link">
+              <div class="c-voice__card">
+                <div class="c-voice__img">
+                  <img src="./images/voice2.jpg" alt="" />
+                  <p class="c-voice__id">#02</p>
+                </div>
+                <div class="c-voice__content">
+                  <h3 class="c-voice__job">20代男性 会社員</h3>
+                  <p class="c-voice__text">
+                    ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
+                  </p>
+                </div>
               </div>
-              <div class="c-voice__content">
-                <p class="c-voice__job">20代男性 会社員</p>
-                <p class="c-voice__text">
-                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
-                </p>
-              </div>
-            </div>
+            </a>
           </li>
 
           <li class="p-voice__swiper-slide swiper-slide">
@@ -309,7 +309,7 @@
                 <p class="c-voice__id">#03</p>
               </div>
               <div class="c-voice__content">
-                <p class="c-voice__job">20代男性 会社員</p>
+                <h3 class="c-voice__job">20代男性 会社員</h3>
                 <p class="c-voice__text">
                   ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
                 </p>
@@ -318,52 +318,59 @@
           </li>
 
           <li class="p-voice__swiper-slide swiper-slide">
-            <div class="c-voice__card">
-              <div class="c-voice__img">
-                <img src="./images/voice4.jpg" alt="" />
-                <p class="c-voice__id">#04</p>
+            <a href="#" class="p-voice__item-link">
+              <div class="c-voice__card">
+                <div class="c-voice__img">
+                  <img src="./images/voice4.jpg" alt="" />
+                  <p class="c-voice__id">#04</p>
+                </div>
+                <div class="c-voice__content">
+                  <h3 class="c-voice__job">20代男性 会社員</h3>
+                  <p class="c-voice__text">
+                    ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
+                  </p>
+                </div>
               </div>
-              <div class="c-voice__content">
-                <p class="c-voice__job">20代男性 会社員</p>
-                <p class="c-voice__text">
-                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
-                </p>
-              </div>
-            </div>
+            </a>
           </li>
 
           <li class="p-voice__swiper-slide swiper-slide">
-            <div class="c-voice__card">
-              <div class="c-voice__img">
-                <img src="./images/voice5.jpg" alt="" />
-                <p class="c-voice__id">#05</p>
+            <a href="#" class="p-voice__item-link">
+              <div class="c-voice__card">
+                <div class="c-voice__img">
+                  <img src="./images/voice5.jpg" alt="" />
+                  <p class="c-voice__id">#05</p>
+                </div>
+                <div class="c-voice__content">
+                  <h3 class="c-voice__job">20代男性 会社員</h3>
+                  <p class="c-voice__text">
+                    ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
+                  </p>
+                </div>
               </div>
-              <div class="c-voice__content">
-                <p class="c-voice__job">20代男性 会社員</p>
-                <p class="c-voice__text">
-                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
-                </p>
-              </div>
-            </div>
+            </a>
           </li>
 
-          <li class="p-voice__swiper- swiper-slide">
-            <div class="c-voice__card">
-              <div class="c-voice__img">
-                <img src="./images/voice6.jpg" alt="" />
-                <p class="c-voice__id">#06</p>
+          <li class="p-voice__swiper-slide  swiper-slide">
+            <a href="#" class="p-voice__item-link">
+              <div class="c-voice__card">
+                <div class="c-voice__img">
+                  <img src="./images/voice6.jpg" alt="" />
+                  <p class="c-voice__id">#06</p>
+                </div>
+                <div class="c-voice__content">
+                  <h3 class="c-voice__job">20代男性 会社員</h3>
+                  <p class="c-voice__text">
+                    ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
+                  </p>
+                </div>
               </div>
-              <div class="c-voice__content">
-                <p class="c-voice__job">20代男性 会社員</p>
-                <p class="c-voice__text">
-                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
-                </p>
-              </div>
-            </div>
+            </a>
           </li>
         </ul>
       </div>
     </section>
+
     <section class="p-reason">
       <div class="p-reason__wrapper">
         <div class="p-reason__inner">
@@ -371,150 +378,152 @@
             <span class="c-title__en" aria-hidden="true">Reason</span>
             <span class="c-title__ja">私たちが選ばれる理由</span>
           </h2>
-          <div class="p-reason__item1">
-            <div class="p-reason__item-left1 p-reason__content-left">
-              <div class="p-reason__item-label js-fade__left">
-                <span class="p-reason__item-id">01</span>
-                <h3 class="p-reason__item-title">営業電話しない！ <br>紹介・リピート率で運用</h3>
+          <ul class="p-reason__items">
+            <li class="p-reason__item1 p-reason__item">
+              <div class="p-reason__item-left1 p-reason__content-left">
+                <div class="p-reason__item-label js-fade__left">
+                  <span class="p-reason__item-id">01</span>
+                  <h3 class="p-reason__item-title">営業電話しない！ <br>紹介・リピート率で運用</h3>
+                </div>
+                <p class="p-reason__item-text1">ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト</p>
               </div>
-              <p class="p-reason__item-text1">ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト</p>
-            </div>
-            <div class="p-reason__item-img1">
-              <img src="./images/reason-2.jpg" alt="">
-            </div>
-          </div>
-          <div class="p-reason__item2">
-            <div class="p-reason__item-img2">
-              <img src="./images/reason-1.jpg" alt="">
-            </div>
-            <div class="p-reason__item-right p-reason__content-right">
-              <div class="p-reason__item-label2 js-fade__right">
-                <span class="p-reason__item-id">02</span>
-                <h3 class="p-reason__item-title">業界No,1！<br>
-                  99%以上をこえる<br class="u-mobile-br">入居率！</h3>
+              <div class="p-reason__item-img1 p-reason__item-imgodd">
+                <img src="./images/reason-2.jpg" loading="lazy" width="325" height="230" alt="選ばれる理由イメージ画像">
               </div>
-              <p class="p-reason__item-text2">ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト</p>
-            </div>
+            </li>
+            <li class="p-reason__item2 p-reason__item">
+              <div class="p-reason__item-img2">
+                <img src="./images/reason-1.jpg" loading="lazy" width="330" height="235" alt="選ばれる理由イメージ画像">
+              </div>
+              <div class="p-reason__item-right p-reason__content-right">
+                <div class="p-reason__item-label2 js-fade__right">
+                  <span class="p-reason__item-id">02</span>
+                  <h3 class="p-reason__item-title">業界No,1！<br>
+                    99%以上をこえる<br class="u-mobile-br">入居率！</h3>
+                </div>
+                <p class="p-reason__item-text2">ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト</p>
+              </div>
+            </li>
+            <li class="p-reason__item3 p-reason__item">
+              <div class="p-reason__item-left p-reason__content-left">
+                <div class="p-reason__item-label js-fade__left">
+                  <span class="p-reason__item-id">03</span>
+                  <h3 class="p-reason__item-title">販売だけじゃない！<br>開発から管理まで<br class="u-mobile-br">ワンストップ提供</h3>
+                </div>
+                <p class="p-reason__item-text1">ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト</p>
+              </div>
+              <div class="p-reason__item-img3 p-reason__item-imgodd">
+                <img src="./images/reason-3.jpg" loading="lazy" width="325" height="230" alt="選ばれる理由イメージ画像">
+              </div>
+            </li>
 
-          </div>
-          <div class="p-reason__item3">
-            <div class="p-reason__item-left p-reason__content-left">
-              <div class="p-reason__item-label js-fade__left">
-                <span class="p-reason__item-id">03</span>
-                <h3 class="p-reason__item-title">販売だけじゃない！<br>開発から管理まで<br class="u-mobile-br">ワンストップ提供</h3>
-              </div>
-              <p class="p-reason__item-text1">ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト</p>
-            </div>
-            <div class="p-reason__item-img3">
-              <img src="./images/reason-3.jpg" alt="">
-            </div>
-          </div>
+          </ul>
         </div>
-      </div>
-      <div class="p-reason__banner">
-        <div class="p-reason__bg-area">
-          <picture class="p-reason__banner-item">
-            <source srcset="./images/banner-2.png" media="(min-width: 768px)" />
-            <img src="./images/banner2.png" alt="" class="p-reason__banner-img" />
-          </picture>
+        <div class="p-reason__banner">
+          <div class="p-reason__bg-area">
+            <picture class="p-reason__banner-item">
+              <source srcset="./images/banner-2.png" media="(min-width: 768px)" />
+              <img src="./images/banner2.png" alt="" class="p-reason__banner-img" />
+            </picture>
 
-          <picture class="p-reason__banner-item">
-            <source srcset="./images/banner-pc2.jpg" media="(min-width: 768px)" />
-            <img src="./images/banner2.jpg" alt="" class="p-reason__banner-img" />
-          </picture>
-        </div>
-
-        <div class="p-reason__banner-wrapper">
-          <div class="p-reason__content">
-            <p class="p-reason__banner-text">
-              参加者全員に「不動産投資ガイド」
-            </p>
-            <p class="p-reason__banner-yellow">無料プレゼント！</p>
+            <picture class="p-reason__banner-item">
+              <source srcset="./images/banner-pc2.jpg" media="(min-width: 768px)" />
+              <img src="./images/banner2.jpg" alt="" class="p-reason__banner-img" />
+            </picture>
           </div>
-          <button class="c-button__black p-reason__black">
-            <a href="#" class="c-button__black-link">無料セミナー日程を確認する</a>
-          </button>
+
+          <div class="p-reason__banner-wrapper">
+            <div class="p-reason__content">
+              <p class="p-reason__banner-text">
+                参加者全員に「不動産投資ガイド」
+              </p>
+              <p class="p-reason__banner-yellow">無料プレゼント！</p>
+            </div>
+            <a href="#" class=" p-reason__black
+            p-fv__button-black
+            c-button__black ">無料セミナー日程を確認する</a>
+          </div>
         </div>
       </div>
     </section>
     <section class="p-flow">
       <div class="p-flow__inner">
-        <h2 class="c-title js-fade__item">
-          <span class="c-title__en" aria-hidden="true">Flow</span>
-          <span class="c-title__ja">セミナー受講までの流れ</span>
+        <h2 class="p-flow-title c-title js-fade__item">
+          <span class="p-title__en c-title__en" aria-hidden="true">Flow</span>
+          <span class="p-title__ja--flow c-title__ja">セミナー受講までの流れ</span>
         </h2>
-        <ul class="c-flow__list p-flow__list">
-          <li class="c-flow__item js-fade__item">
-            <div class="c-flow__icon">
-              <div class="c-flow__icon-base">
-                <div class="c-flow__icon-img">
-                  <img src="./images/flow-icon1.svg" alt="" />
+        <ul class="p-flow__list c-flow__list">
+          <li class="p-flow__item c-flow__item js-fade__item">
+            <div class="p-flow__icon c-flow__icon">
+              <div class="p-flow__icon-base c-flow__icon-base">
+                <div class="p-flow__icon-img c-flow__icon-img">
+                  <img src="./images/flow-icon1.svg" alt="申し込みイメージ画像" />
                 </div>
               </div>
             </div>
-            <div class="c-flow__item-container">
-              <h3 class="c-flow__item-label">お申し込み</h3>
-              <p class="c-flow__item-text">
+            <div class="p-flow__item-container c-flow__item-container">
+              <h3 class="p-flow__item-label c-flow__item-label">お申し込み</h3>
+              <p class="p-flow__item-text c-flow__item-text">
                 ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここ
               </p>
             </div>
           </li>
-          <li class="c-flow__item js-fade__item">
-            <div class="c-flow__icon">
-              <div class="c-flow__icon-base">
-                <div class="c-flow__icon-img">
-                  <img src="./images/flow-icon2.jpg" alt="" />
+          <li class="p-flow__item c-flow__item js-fade__item">
+            <div class="p-flow__icon c-flow__icon">
+              <div class="p-flow__icon-base c-flow__icon-base">
+                <div class="p-flow__icon-img c-flow__icon-img">
+                  <img src="./images/flow-icon2.jpg" alt="お見積もりイメージ画像" />
                 </div>
               </div>
             </div>
-            <div class="c-flow__item-container">
-              <h3 class="c-flow__item-label">お見積もり</h3>
-              <p class="c-flow__item-text">
+            <div class="p-flow__item-container c-flow__item-container">
+              <h3 class="p-flow__item-label c-flow__item-label">お見積もり</h3>
+              <p class="p-flow__item-text c-flow__item-text">
                 ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここ
               </p>
             </div>
           </li>
-          <li class="c-flow__item js-fade__item">
-            <div class="c-flow__icon">
-              <div class="c-flow__icon-base">
-                <div class="c-flow__icon-img">
-                  <img src="./images/flow-icon3.svg" alt="" />
+          <li class="p-flow__item c-flow__item js-fade__item">
+            <div class="p-flow__icon c-flow__icon">
+              <div class="p-flow__icon-base c-flow__icon-base">
+                <div class="p-flow__icon-img c-flow__icon-img">
+                  <img src="./images/flow-icon3.svg" alt="申請完了イメージ画像" />
                 </div>
               </div>
             </div>
-            <div class="c-flow__item-container">
-              <h3 class="c-flow__item-label">申請完了</h3>
-              <p class="c-flow__item-text">
+            <div class="p-flow__item-container c-flow__item-container">
+              <h3 class="p-flow__item-label c-flow__item-label">申請完了</h3>
+              <p class="p-flow__item-text c-flow__item-text">
                 ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここ
               </p>
             </div>
           </li>
-          <li class="c-flow__item js-fade__item">
-            <div class="c-flow__icon">
-              <div class="c-flow__icon-base">
-                <div class="c-flow__icon-img">
-                  <img src="./images/flow-icon4.svg" alt="" />
+          <li class="p-flow__item c-flow__item js-fade__item">
+            <div class="p-flow__icon c-flow__icon">
+              <div class="p-flow__icon-base c-flow__icon-base">
+                <div class="p-flow__icon-img c-flow__icon-img">
+                  <img src="./images/flow-icon4.svg" alt="入金確認イメージ画像" />
                 </div>
               </div>
             </div>
-            <div class="c-flow__item-container">
-              <h3 class="c-flow__item-label">入金確認</h3>
-              <p class="c-flow__item-text">
+            <div class="p-flow__item-container c-flow__item-container">
+              <h3 class="p-flow__item-label c-flow__item-label">入金確認</h3>
+              <p class="p-flow__item-text c-flow__item-text">
                 ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここ
               </p>
             </div>
           </li>
-          <li class="c-flow__item js-fade__item">
-            <div class="c-flow__icon">
-              <div class="c-flow__icon-base">
-                <div class="c-flow__icon-img">
-                  <img src="./images/flow-icon5.svg" alt="" />
+          <li class="p-flow__item c-flow__item js-fade__item">
+            <div class="p-flow__icon c-flow__icon">
+              <div class="p-flow__icon-base c-flow__icon-base">
+                <div class="p-flow__icon-img c-flow__icon-img">
+                  <img src="./images/flow-icon5.svg" alt="研修スタートイメージ画像" />
                 </div>
               </div>
             </div>
-            <div class="c-flow__item-container">
-              <h3 class="c-flow__item-label">研修スタート</h3>
-              <p class="c-flow__item-text">
+            <div class="p-flow__item-container c-flow__item-container">
+              <h3 class="p-flow__item-label c-flow__item-label">研修スタート</h3>
+              <p class="p-flow__item-text c-flow__item-text">
                 ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここ
               </p>
             </div>
@@ -525,117 +534,117 @@
     <section class="p-schedule">
       <div class="p-schedule__wrapper">
         <div class="l-inner">
-          <h2 class="c-title js-fade__item">
-            <span class="c-title__en" aria-hidden="true">Schedule</span>
-            <span class="c-title__ja p-schedule__title">無料セミナースケジュール</span>
+          <h2 class="p-title c-title js-fade__item p-schrdule__title">
+            <span class="p-title__en c-title__en" aria-hidden="true">Schedule</span>
+            <span class="p-title__ja c-title__ja">無料セミナースケジュール</span>
           </h2>
         </div>
         <div class="p-schedule__inner">
-          <ul class="c-schedule__list p-schedule__list">
-            <li class="c-schedule__item">
-              <div class="c-schedule__date">
-                <p class="c-schedule__day">5/20(月)</p>
-                <p class="c-schedule__time time-top">
+          <ul class="p-schedule__list c-schedule__list">
+            <li class="p-schedule__item c-schedule__item">
+              <div class="p-schedule__date c-schedule__date">
+                <time datetime="2024-05-20" class="p-schedule__day c-schedule__day">5/20(月)</time>
+                <p class="p-schedule__time c-schedule__time time-top">
                   13:30〜<br />
                   15:30
                 </p>
               </div>
-              <div class="c-schedule__content">
-                <h3 class="c-schedule__title">
+              <div class="p-schedule__content c-schedule__content">
+                <h3 class="p-schedule__title c-schedule__title">
                   不動産投資を始めるために知っておくべきこと<br>
                   〜初心者・女性オーナー様に大人気！〜
                 </h3>
-                <p class="c-schedule__text">
-                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト…
+                <p class="p-schedule__text c-schedule__text">
+                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
                 </p>
               </div>
-              <div class="c-schedule__btns">
-                <a href="#" class="c-schedule__btn-blue">お申し込み</a>
-                <a href="#" class="c-schedule__btn-black">詳　細</a>
+              <div class="p-schedule__btns c-schedule__btns">
+                <a href="#" class="p-schedule__btn-blue c-schedule__btn-blue">お申し込み</a>
+                <a href="#" class="p-schedule__btn-black c-schedule__btn-black">詳　細</a>
               </div>
             </li>
-            <li class="c-schedule__item">
-              <div class="c-schedule__date">
-                <p class="c-schedule__day">5/20(月)</p>
+            <li class="p-schedule__item c-schedule__item">
+              <div class="p-schedule__date c-schedule__date">
+                <time datetime="2024-05-20" class="p-schedule__day c-schedule__day">5/20(月)</time>
+                <p class="p-schedule__time c-schedule__time">
+                  13:30〜<br />
+                  15:30
+                </p>
+              </div>
+              <div class="p-schedule__content c-schedule__content">
+                <h3 class="p-schedule__title c-schedule__title">
+                  不動産投資を始めるために<br class="u-mobile-br">知っておくべきこと
+                </h3>
+                <p class="p-schedule__text c-schedule__text">
+                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
+                </p>
+              </div>
+              <div class="p-schedule__btns c-schedule__btns">
+                <a href="#" class="p-schedule__btn-blue c-schedule__btn-blue">お申し込み</a>
+                <a href="#" class="p-schedule__btn-black c-schedule__btn-black">詳　細</a>
+              </div>
+            </li>
+            <li class="p-schedule__item c-schedule__item">
+              <div class="p-schedule__date c-schedule__date">
+                <time datetime="2024-05-20" class="p-schedule__day c-schedule__day">5/20(月)</time>
+                <p class="p-schedule__time c-schedule__time">
+                  13:30〜<br />
+                  15:30
+                </p>
+              </div>
+              <div class="p-schedule__content c-schedule__content">
+                <h3 class="p-schedule__title c-schedule__title">
+                  不動産投資を始めるために<br class="u-mobile-br">知っておくべきこと
+                </h3>
+                <p class="p-schedule__text c-schedule__text">
+                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
+                </p>
+              </div>
+              <div class="p-schedule__btns c-schedule__btns">
+                <a href="#" class="p-schedule__btn-blue c-schedule__btn-blue">お申し込み</a>
+                <a href="#" class="p-schedule__btn-black c-schedule__btn-black">詳　細</a>
+              </div>
+            </li>
+            <li class="p-schedule__item c-schedule__item">
+              <div class="p-schedule__date c-schedule__date">
+                <time datetime="2024-05-20" class="p-schedule__day c-schedule__day">5/20(月)</time>
+                <p class="p-schedule__time c-schedule__time">
+                  13:30〜<br />
+                  15:30
+                </p>
+              </div>
+              <div class="p-schedule__content c-schedule__content">
+                <h3 class="p-schedule__title c-schedule__title">
+                  不動産投資を始めるために<br class="u-mobile-br">知っておくべきこと
+                </h3>
+                <p class="p-schedule__text c-schedule__text">
+                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
+                </p>
+              </div>
+              <div class="p-schedule__btns c-schedule__btns">
+                <a href="#" class="p-schedule__btn-blue c-schedule__btn-blue">お申し込み</a>
+                <a href="#" class="p-schedule__btn-black c-schedule__btn-black">詳　細</a>
+              </div>
+            </li>
+            <li class="p-schedule__item c-schedule__item">
+              <div class="p-schedule__date c-schedule__date">
+                <time datetime="2024-05-20" class="p-schedule__day c-schedule__day">5/20(月)</time>
                 <p class="c-schedule__time">
                   13:30〜<br />
                   15:30
                 </p>
               </div>
-              <div class="c-schedule__content">
-                <h3 class="c-schedule__title">
+              <div class="p-schedule__content c-schedule__content">
+                <h3 class="p-schedule__title c-schedule__title">
                   不動産投資を始めるために<br class="u-mobile-br">知っておくべきこと
                 </h3>
-                <p class="c-schedule__text">
+                <p class=" p-schedule__text c-schedule__text">
                   ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
                 </p>
               </div>
-              <div class="c-schedule__btns">
-                <a href="#" class="c-schedule__btn-blue p-schedule__btn-blue">お申し込み</a>
-                <a href="#" class="c-schedule__btn-black p-schedule__btn-black">詳　細</a>
-              </div>
-            </li>
-            <li class="c-schedule__item">
-              <div class="c-schedule__date">
-                <p class="c-schedule__day">5/20(月)</p>
-                <p class="c-schedule__time">
-                  13:30〜<br />
-                  15:30
-                </p>
-              </div>
-              <div class="c-schedule__content">
-                <h3 class="c-schedule__title">
-                  不動産投資を始めるために<br class="u-mobile-br">知っておくべきこと
-                </h3>
-                <p class="c-schedule__text">
-                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
-                </p>
-              </div>
-              <div class="c-schedule__btns">
-                <a href="#" class="c-schedule__btn-blue p-schedule__btn-blue">お申し込み</a>
-                <a href="#" class="c-schedule__btn-black p-schedule__btn-black">詳　細</a>
-              </div>
-            </li>
-            <li class="c-schedule__item">
-              <div class="c-schedule__date">
-                <p class="c-schedule__day">5/20(月)</p>
-                <p class="c-schedule__time">
-                  13:30〜<br />
-                  15:30
-                </p>
-              </div>
-              <div class="c-schedule__content">
-                <h3 class="c-schedule__title">
-                  不動産投資を始めるために<br class="u-mobile-br">知っておくべきこと
-                </h3>
-                <p class="c-schedule__text">
-                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
-                </p>
-              </div>
-              <div class="c-schedule__btns">
-                <a href="#" class="c-schedule__btn-blue p-schedule__btn-blue">お申し込み</a>
-                <a href="#" class="c-schedule__btn-black p-schedule__btn-black">詳　細</a>
-              </div>
-            </li>
-            <li class="c-schedule__item">
-              <div class="c-schedule__date">
-                <p class="c-schedule__day">5/20(月)</p>
-                <p class="c-schedule__time">
-                  13:30〜<br />
-                  15:30
-                </p>
-              </div>
-              <div class="c-schedule__content">
-                <h3 class="c-schedule__title">
-                  不動産投資を始めるために<br class="u-mobile-br">知っておくべきこと
-                </h3>
-                <p class="c-schedule__text">
-                  ここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキストここにテキスト
-                </p>
-              </div>
-              <div class="c-schedule__btns">
-                <a href="#" class="c-schedule__btn-blue p-schedule__btn-blue">お申し込み</a>
-                <a href="#" class="c-schedule__btn-black p-schedule__btn-black">詳　細</a>
+              <div class="p-schedule__btns c-schedule__btns">
+                <a href="#" class="p-schedule__btn-blue c-schedule__btn-blue">お申し込み</a>
+                <a href="#" class="p-schedule__btn-black c-schedule__btn-black">詳　細</a>
               </div>
             </li>
           </ul>
@@ -645,9 +654,9 @@
     <section class="p-contact">
       <div class="p-contact__wrapper">
         <div class="l-inner">
-          <h2 class="c-title js-fade__item">
-            <span class="c-title__en p-contact__title" aria-hidden="true">Contact</span>
-            <span class="c-title__ja p-contact__title">お申し込みはこちら</span>
+          <h2 class="p-title c-title js-fade__item">
+            <span class=" p-title__en c-title__en p-contact__title" aria-hidden="true">Contact</span>
+            <span class="p-title__ja c-title__ja p-contact__title">お申し込みはこちら</span>
           </h2>
         </div>
         <div class="p-contact__inner">
@@ -656,7 +665,7 @@
               <label for="company">会社名</label>
               <input type="text" id="company" name="company" placeholder="株式会社アシストセミナー">
             </div>
-            <div class="p-contact__form-item -short">
+            <div class="p-contact__form-item --short">
               <label for="zip">郵便番号</label>
               <input type="tel" id="zip" name="zip" placeholder="000-0000">
             </div>
@@ -664,32 +673,32 @@
               <label for="address">住　所<span>※</span></label>
               <input type="text" id="address" name="address" placeholder="東京都新宿区XXX-XXXX">
             </div>
-            <div class="p-contact__form-item -medium">
+            <div class="p-contact__form-item --medium">
               <label for="apartment">所属部署</label>
               <input type="text" id="apartment" name="apartment" placeholder="広報部">
             </div>
-            <div class="p-contact__form-item -short">
+            <div class="p-contact__form-item --short">
               <label for="name">
                 氏　名<span>※</span></label>
               <input type="text" id="name" name="name" placeholder="田中　太郎">
             </div>
-            <div class="p-contact__form-item -short">
+            <div class="p-contact__form-item --short">
               <label for="kana">フリガナ<span>※</span></label>
               <input type="text" id="kana" name="kana" placeholder="タナカ　タロウ">
             </div>
-            <div class="p-contact__form-item -medium">
+            <div class="p-contact__form-item --medium">
               <label for="tel">電話番号<span>※</span></label>
               <input type="tel" id="tel" name="tel" placeholder="000-0000-0000">
             </div>
-            <div class="p-contact__form-item -medium">
+            <div class="p-contact__form-item --medium">
               <label for="email">メールアドレス<span>※</span></label>
               <input type="email" id="email" name="email" placeholder="XXXX@XXXXX.com">
             </div>
             <div class="p-contact__form-item">
-              <label>受講希望年月<span>※</span></label>
+              <label for="year">受講希望年月<span>※</span></label>
             </div>
             <div class="p-contact__form-select-wrapper">
-              <select name="year" id="year" aria-placeholder="2024">
+              <select name="year" id="year">
                 <option value="" selected hidden>2024</option>
                 <option value="2024">2024</option>
                 <option value="2025">2025</option>
@@ -716,22 +725,21 @@
               <label for="message">備　考</label>
               <textarea name="message" id="message" placeholder="お問い合わせ内容をご記入ください。"></textarea>
             </div>
+            <p class="p-contact__text">
+              <label class="p-contact__privacy">
+                <input type="checkbox" name="privacy" class="p-contact__checkbox">
+              </label>
+              <a href="#">個人情報保護方針</a>
+              に同意いただけましたら、<br class="u-mobile-br">送信ボタンを押してください。
+            </p>
           </form>
-
-          <p class="p-contact__text">
-            <label class="p-contact__privacy">
-              <input type="checkbox" name="privacy" class="p-contact__checkbox">
-            </label>
-            <a href="#">個人情報保護方針</a>
-            に同意いただけましたら、<br class="u-mobile-br">送信ボタンを押してください。
-          </p>
           <a href="#" class="p-contact__link">内容を確認</a>
         </div>
       </div>
     </section>
   </main>
   <footer class="p-footer">
-    <div class="l-inner">
+    <div class="l-inner p-footer__inner">
       <h2 class="p-footer__site-title">
         <a href="#" class="p-footer__link">ASSIST seminar</a>
       </h2>
@@ -740,14 +748,14 @@
           <li class="p-footer__nav-item">
             <span class="p-footer__nav-title">開催予定のセミナー</span>
             <ul class="p-footer__nav-sublist">
-              <li class="footer-sublist__item">
-                <a href="#" class="footer-sublist__link">不動産セミナー</a>
+              <li class="p-footer-sublist__item">
+                <a href="#" class="p-footer-sublist__link">不動産セミナー</a>
               </li>
-              <li class="footer-sublist__item">
-                <a href="#" class="footer-sublist__link">投資信託セミナー</a>
+              <li class="p-footer-sublist__item">
+                <a href="#" class="p-footer-sublist__link">投資信託セミナー</a>
               </li>
-              <li class="footer-sublist__item">
-                <a href="#" class="footer-sublist__link">仮想通貨セミナー</a>
+              <li class="p-footer-sublist__item">
+                <a href="#" class="p-footer-sublist__link">仮想通貨セミナー</a>
               </li>
             </ul>
           </li>
@@ -762,7 +770,7 @@
     </div>
     <div class="p-footer__container">
       <a href="#" class="p-footer__company-link">運営会社</a>
-      <a href="#">プライバシーポリシー</a>
+      <a href="#" class="p-footer__privacy">プライバシーポリシー</a>
     </div>
     <small>&copy;2024 ASSIST seminar</small>
   </footer>

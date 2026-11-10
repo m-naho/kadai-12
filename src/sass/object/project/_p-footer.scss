@@ -2,11 +2,11 @@
 .p-footer {
   margin-top: rem(30);
   @include mq(md) {
-    margin-top: rem(100);
+    margin-top: rem(70);
   }
 }
 
-.l-inner {
+.p-footer__inner {
   @include mq(md) {
     display: flex;
   }
@@ -21,6 +21,7 @@
   @include mq(md) {
     font-size: rem(34);
     white-space: nowrap;
+    padding: rem(20) rem(15);
   }
 }
 
@@ -35,8 +36,8 @@
   padding: 0 rem(15);
   margin-top: rem(40);
   @include mq(md) {
-    margin-left: rem(120);
-    margin-top: 0;
+    margin-left: rem(100);
+    margin-top: rem(20);
     padding: 0;
     display: block;
     text-align: center;
@@ -162,13 +163,12 @@
   @include mq(md) {
     color: #2a6eae;
     font-size: rem(18);
-    border-bottom: none;
-    padding: 0;
+    padding-bottom: rem(5);
     margin-top: 0;
     margin-right: rem(20);
     font-size: rem(18);
     display: block;
-    height: rem(25);
+    // height: rem(25);
     width: fit-content;
     padding-right: rem(30);
     border-bottom: 1px solid $blue;
@@ -184,7 +184,7 @@
   }
 }
 
-.footer-sublist__item {
+.p-footer-sublist__item {
   position: relative;
   padding-top: rem(20);
 
@@ -192,20 +192,20 @@
     content: "";
     position: absolute;
     right: 5%;
-    top: 50%;
-    transform: translateY(-50%) rotate(45deg); // 45度傾けて矢印にする
+    top: 70%;
+    transform: translateY(-50%) rotate(45deg) skew(-15deg, -15deg); 
 
-    width: rem(8);
-    height: rem(8);
-    border-top: 1px solid #333;
-    border-right: 1px solid #333;
+    width: rem(10);
+    height: rem(10);
+    border-top: 2px solid #333;
+    border-right: 2px solid #333;
     @include mq(md) {
       right: 15%;
     }
   }
 }
 
-.footer-sublist__link {
+.p-footer-sublist__link {
   font-size: rem(16);
   font-weight: 400;
   letter-spacing: 0.075em;
@@ -224,12 +224,14 @@
   font-size: rem(14);
   @include mq(md) {
     font-size: rem(16);
+      padding: rem(20);
+      text-align: center;
   }
 }
 
 .p-footer__company-link {
   position: relative;
-  padding-right: rem(20);
+  padding-inline: rem(20);
   margin-right: rem(20);
   &::after {
     position: absolute;
@@ -240,6 +242,9 @@
     top: 50%;
     transform: translateY(-50%);
     right: 0;
+  }
+  @include mq(md) {
+    margin-right: 0;
   }
 }
 

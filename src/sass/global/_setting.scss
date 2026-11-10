@@ -12,6 +12,15 @@ $padding-sp: 30px;
 $font-main: "Noto Sans JP", sans-serif;
 $font-sub: "Lato", sans-serif;
 
+@font-face {
+  font-family: 'Holland';
+  src: url('../fonts/Holland.woff2') format('woff2'),
+        url('../fonts/Holland.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap; 
+}
+
 // 色指定
 $black: #000;
 $white: #fff;

@@ -37,7 +37,9 @@
   @include mq(md) {
     height: rem(680);
     aspect-ratio: 1440 / 680;
-    // max-height: 680px;
+  }
+  @media screen and (min-width: 1440px) { 
+    height: auto;
   }
 
   img {
@@ -60,15 +62,19 @@
 }
 
 .p-fv__reserve-circle {
-  width: calc(280 / 750 * 100vw);
-  height: calc(80 / 750 * 100vw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: rem(10);
+  width: rem(140);
+  height: rem(40);
   background-color: $orange;
   color: $white;
-  font-size: calc(28 / 750 * 100vw);
+  font-size: rem(14);
   font-weight: 700;
   letter-spacing: 0.075em;
   border: rem(2) solid $white;
-  border-radius: calc(40 / 750 * 100vw);
+  border-radius: rem(40);
   top: rem(70);
   right: 8%;
   opacity: 0;
@@ -98,26 +104,24 @@
 
 .p-fv__circle-link {
   position: relative;
-  padding-inline: 0 rem(20);
-  width: 100%;
-  height: 100%;
+  padding-right: rem(20);
+  color: $white;
 
   &::before {
     // 外側の丸
     content: "";
     position: absolute;
-    // right: calc(-10 / 750 * 100vw);
-    right: -2%;
+    right: 10%;
     top: 50%;
     transform: translateY(-50%);
-    width: calc(30 / 750 * 100vw);
-    height: calc(30 / 750 * 100vw);
+    width: rem(18);
+    height: rem(18);
     background-color: $white;
     border-radius: 50%;
     @include mq(md) {
       width: rem(25);
       height: rem(25);
-      right: -7%;
+      right: 13%;
     }
   }
 
@@ -125,7 +129,7 @@
     // 中の三角
     content: "";
     position: absolute;
-    right: 2%;
+    right: 13%;
     top: 50%;
     transform: translateY(-50%);
     // 三角形の作り方
@@ -133,7 +137,7 @@
     border-width: rem(6) 0 rem(6) rem(8);
     border-color: transparent transparent transparent $orange;
     @include mq(md) {
-      right: -2%;
+      right: 16%;
       border-width: rem(6) 0 rem(6) rem(8);
     }
   }
@@ -233,18 +237,18 @@
 }
 
 .p-fv__reserve-square {
-  width: calc(195 / 750 * 100vw);
-  height: calc(156 / 750 * 100vw);
+  width: rem(100);
+  height: rem(80);
   background-color: $orange;
-  border: rem(2) solid $white;
+  border: rem(3) solid $white;
   border-radius: rem(10);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   position: absolute;
-  bottom: calc(74 / 750 * 100vw);
-  right: calc(6 / 750 * 100vw);
+  bottom: rem(37);
+  right: rem(3);
 
   transition:
     opacity 0.3s,
@@ -255,16 +259,23 @@
     pointer-events: none;
   }
   @include mq(md) {
-    width: rem(210);
+    width: rem(190);
     height: rem(170);
     top: rem(450);
+    bottom: auto;
     right: 1%;
     box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    transition: 0.3s;
+    &:hover {
+      cursor: pointer;
+      background-color: coral;
+    }
   }
 }
 
 .p-fv__button-icon {
-  width: calc(90 / 750 * 100vw);
+  width: rem(40);
   height: auto;
   @include mq(md) {
     width: rem(90);
@@ -273,32 +284,33 @@
   }
 }
 
-.p-fv__square-link {
-  font-size: calc(22 / 750 * 100vw);
+.p-fv__square-text {
+  font-size: rem(13);
   font-weight: 700;
   color: $white;
   position: relative;
-  padding-right: rem(20);
+  padding-right: rem(10);
   @include mq(md) {
     font-size: rem(20);
     margin-bottom: rem(20);
+    margin-left: rem(-20);
   }
 
   &::before {
     // 外側の丸
     content: "";
     position: absolute;
-    width: calc(25 / 750 * 100vw);
-    height: calc(25 / 750 * 100vw);
+    width: rem(12);
+    height: rem(12);
     background-color: $white;
     border-radius: 50%;
-    right: 0;
-    top: 50%;
+    right: -2%;
+    top: 54%;
     transform: translateY(-50%);
     @include mq(md) {
-      right: -7%;
-      width: rem(25);
-      height: rem(25);
+      right: -15%;
+      width: rem(22);
+      height: rem(22);
     }
   }
 
@@ -306,15 +318,15 @@
     // 中の三角
     content: "";
     position: absolute;
-    right: rem(3);
-    top: 50%;
+    right: 2%;
+    top: 54%;
     transform: translateY(-50%);
     // 三角形の作り方
     border-style: solid;
-    border-width: rem(4) 0 rem(4) rem(6);
+    border-width: rem(3) 0 rem(3) rem(4);
     border-color: transparent transparent transparent $orange;
     @include mq(md) {
-      right: rem(-5);
+      right: -12%;
       border-width: rem(8) 0 rem(8) rem(10);
     }
   }
@@ -325,52 +337,8 @@
   bottom: 0;
   left: 50%;
   transform: translate(-50%, 50%);
-  width: calc(480 / 750 * 100vw);
-  height: calc(100 / 750 * 100vw);
   @include mq(md) {
     width: rem(420);
     height: rem(75);
-  }
-}
-
-.p-fv__black-link {
-  font-size: calc(28 / 750 * 100vw);
-  @include mq(md) {
-    font-size: rem(22);
-  }
-
-  &::before {
-    // 外側の丸
-    content: "";
-    position: absolute;
-    width: calc(25 / 750 * 100vw);
-    height: calc(25 / 750 * 100vw);
-    background-color: $white;
-    border-radius: 50%;
-    right: calc(20 / 750 * 100vw);
-    top: 50%;
-    transform: translateY(-50%);
-    @include mq(md) {
-      right: 7%;
-      width: rem(25);
-      height: rem(25);
-    }
-  }
-
-  &::after {
-    // 中の三角
-    content: "";
-    position: absolute;
-    right: calc(25 / 750 * 100vw);
-    top: 50%;
-    transform: translateY(-50%);
-    // 三角形の作り方
-    border-style: solid;
-    border-width: rem(6) 0 rem(6) rem(8);
-    border-color: transparent transparent transparent $black;
-    @include mq(md) {
-      right: 9%;
-      border-width: rem(6) 0 rem(6) rem(8);
-    }
   }
 }

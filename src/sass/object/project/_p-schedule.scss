@@ -8,7 +8,7 @@
 
 .p-schedule__title {
   @include mq(md) {
-    font-size: rem(40);
+    font-size: rem(20);
   }
 }
 
@@ -36,9 +36,13 @@
 .p-schedule__list {
   max-width: rem(500);
   @include mq(md) {
-    max-width: none;
+    max-width: rem(1400);
     margin-block: rem(20) rem(40);
   }
+}
+
+.p-schedule__item {
+  max-width: 100%;
 }
 
 .c-schedule__item:first-child {

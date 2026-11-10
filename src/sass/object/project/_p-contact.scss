@@ -1,6 +1,4 @@
 @use "global" as *;
-.p-contact {
-}
 
 .p-contact__wrapper {
   background-color: #2a6eae;
@@ -11,20 +9,8 @@
   }
 }
 
-.l-inner {
-}
-
 .p-contact__title {
-  color: $white;
-}
-
-.c-title {
-}
-
-.c-title__en {
-}
-
-.c-title__ja {
+  color: #e6eef6;
 }
 
 .p-contact__inner {
@@ -49,9 +35,9 @@
   margin: 0;
   @include mq(md) {
     display: grid;
-    grid-template-columns: auto 1fr;
-    column-gap: rem(25); // ラベルと入力欄の間の隙間
-    row-gap: rem(10); // 行同士の隙間
+    grid-template-columns: auto minmax(rem(50), 1fr);
+    column-gap: rem(25);
+    row-gap: rem(10); 
   }
 }
 
@@ -65,15 +51,17 @@
     flex-direction: row;
     display: contents;
 
-    &.-medium input {
+    &.--medium input {
       @include mq(md) {
         max-width: 58%;
+        border-radius: rem(8);
       }
     }
 
-    &.-short input {
+    &.--short input {
       @include mq(md) {
         max-width: 35%;
+        border-radius: rem(8);
       }
     }
   }
@@ -110,7 +98,7 @@
   padding: rem(12);
   margin-top: rem(2);
   border: none;
-  border-radius: rem(4);
+  border-radius: rem(8);
   @include mq(md) {
     grid-column: 2 / 3;
     width: 100%;
@@ -143,6 +131,7 @@
 
 #year {
   width: rem(100);
+  border-radius: rem(8);
   @include mq(md) {
     width: rem(120);
   }
@@ -150,6 +139,7 @@
 
 #month {
   width: rem(60);
+  border-radius: rem(8);
 }
 
 .p-contact__form-select-wrapper select {
@@ -184,11 +174,13 @@ option {
   height: rem(110);
   background-color: #e6eef6;
   border: none;
+  border-radius: rem(8);
   @include mq(md) {
     grid-column: 2 / 3;
     width: 100%;
     height: rem(150);
     padding: rem(15) 0 0 rem(20);
+    resize: none;
   }
 }
 
@@ -205,16 +197,19 @@ option {
   font-weight: 700;
   letter-spacing: 0.075em;
   text-align: center;
-  margin-top: rem(25);
+  width: 100%;
+  margin: rem(25) auto;
   line-height: calc(30 / 14);
+  white-space: nowrap;
   @include mq(md) {
     font-size: rem(16);
-    text-align: left;
-    display: block;
-    justify-content: center;
-    align-items: center;
-    margin-top: rem(40);
-    margin-left: 18%;
+    grid-column: 2 / -1; 
+    white-space: normal;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+    width: 100%;
+    text-align: left; 
+    margin: rem(40) 0 rem(25);
   }
 }
 
@@ -222,6 +217,7 @@ option {
   cursor: pointer;
   display: inline-block;
   vertical-align: middle;
+  
 }
 
 .p-contact__text a {
@@ -242,18 +238,35 @@ option {
   margin-inline: auto;
   margin-top: rem(20);
   @include mq(md) {
+    font-size: rem(18);
     width: rem(380);
     height: rem(70);
+    &:hover {
+      opacity: 0.7;
+    }
   }
 }
 
 .p-contact__checkbox {
-  display: none;
+  // display: none;
+  appearance: none;
+  display: inline-block;
+  border: rem(2) solid black;
+  margin: rem(10) 0 0;
+  width: rem(15);
+  height: rem(15);
+  border-radius: rem(3);
   @include mq(md) {
+    appearance: none;
     display: inline-block;
-    margin-inline: rem(20) rem(10);
-    width: rem(16);
-    height: rem(16);
-    vertical-align: middle;
+    border: rem(3) solid black;
+    margin: rem(10) rem(10) 0 0;
+    // vertical-align: middle;
+    width: rem(18);
+    height: rem(18);
+    border-radius: rem(3);
+    &:hover {
+      cursor: pointer;
+    }
   }
 }

@@ -60,6 +60,7 @@ window.addEventListener("DOMContentLoaded", () => {
           490: { slidesPerView: 2.5 },
           630: { slidesPerView: 2.9 },
           768: { slidesPerView: 4.5 },
+          1000: { slidesPerView: 5 },
         },
       });
     }

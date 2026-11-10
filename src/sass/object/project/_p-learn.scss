@@ -51,7 +51,7 @@
 }
 
 .c-learn__img-wrapper {
-  width: 25%;
+  // width: 25%;
   @include mq(md) {
     width: rem(150);
     height: rem(140);
@@ -299,7 +299,6 @@
 .p-learn__black {
   position: relative;
   z-index: 10;
-  display: block;
   top: 52%;
   left: 50%;
   transform: translateX(-50%);
