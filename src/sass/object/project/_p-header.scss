@@ -110,6 +110,16 @@
   top: calc(50% + rem(5));
 }
 
+.js-hamburger.is-open span:nth-child(1) {
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.js-hamburger.is-open span:nth-child(2) {
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
 .p-header__drawer {
   display: block;
   position: fixed;

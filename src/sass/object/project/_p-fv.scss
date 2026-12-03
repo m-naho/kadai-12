@@ -249,6 +249,7 @@
   position: absolute;
   bottom: rem(37);
   right: rem(3);
+  z-index: 1000;
 
   transition:
     opacity 0.3s,
@@ -265,7 +266,6 @@
     bottom: auto;
     right: 1%;
     box-shadow: 4px 4px 15px 0px rgba(0, 0, 0, 0.3);
-    z-index: 1000;
     transition: 0.3s;
     &:hover {
       cursor: pointer;
